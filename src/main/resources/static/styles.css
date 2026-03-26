@@ -1,0 +1,132 @@
+:root {
+    --bg: #f6f6f3;
+    --card: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6b7280;
+    --accent: #1f3a5f;
+    --border: #e5e7eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+    background: linear-gradient(120deg, #f6f6f3 0%, #f1f1e8 45%, #fafaf6 100%);
+    color: var(--text);
+}
+
+header {
+    background: var(--accent);
+    color: #ffffff;
+    padding: 20px 28px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    margin-top: 8px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 16px;
+    font-size: 14px;
+}
+
+main {
+    max-width: 900px;
+    margin: 28px auto;
+    padding: 0 20px 40px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(31, 58, 95, 0.08);
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+form {
+    display: grid;
+    gap: 14px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input, select, button {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    font-size: 14px;
+}
+
+button {
+    background: var(--accent);
+    color: #ffffff;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+}
+
+button.secondary {
+    background: #e6e8ec;
+    color: var(--text);
+}
+
+.alert {
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.alert.success {
+    background: #e5f6ec;
+    color: #116b3c;
+    border: 1px solid #b7e4c7;
+}
+
+.alert.error {
+    background: #fdecea;
+    color: #a61b1b;
+    border: 1px solid #f5c2c0;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+.table th, .table td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.grid-two {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
